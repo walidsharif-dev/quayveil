@@ -1,0 +1,24 @@
+name: Verify reference run
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python lock.py
+      - run: python -m unittest discover -s tests
+      - run: python -m quayveil.secure
+      - run: python isolated.py
+      - run: python -m quayveil.run one
+      - run: python -m quayveil.analyse data/test.csv.gz rerun
+      - run: python -I docs/independent_check.py data/test.csv.gz
+      - run: python figures.py

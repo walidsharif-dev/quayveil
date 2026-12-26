@@ -1,0 +1,5 @@
+# Measurement environment
+
+Linux x86-64 CPU guest, AMD EPYC 9V74 exposed to the guest. CPython 3.12.16. The test process and the spawned evaluator ran locally. OPENBLAS_NUM_THREADS and OMP_NUM_THREADS were 1, both TenSEAL contexts used one thread and each request represented one case. No GPU. The guest ran on shared resources without affinity control. Timing varies with load. Measured with perf_counter_ns. No live network was used. Requirements pin direct numerical, crypto and figure dependencies. The archive includes the local lock for the tested environment. The CI workflow requires manual dispatch.
+
+The clock includes encoding the already assembled history and the final decision. It excludes upstream sensor acquisition, ordinary channel security, request headers, motion-planning compute and process IPC. The experiment uses common scripted transfer and queue delays. It is not a remote server benchmark. Request and reply lengths are the serialised application payloads. The 34,070,520-byte public setup material and process/key setup (3.98 s) are out of band. Use the full latency table to separate the first query, the remaining 2,047 and warm percentiles.

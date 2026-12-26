@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+rerun/
+.DS_Store
+.env*
+*.key
+*.pem

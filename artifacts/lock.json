@@ -1,0 +1,56 @@
+{
+  "locked": "2026-12-26T00:46:41.208289+08:00",
+  "splits": {
+    "train": {
+      "seed": 121,
+      "prefix": "R",
+      "families": 140,
+      "per_family": 36,
+      "id_digest": "06fdb3a2122cea938122a47e46a30f88a6e81c6684a838d76c0a6efa8e8c29a4"
+    },
+    "validation": {
+      "seed": 231,
+      "prefix": "V",
+      "families": 32,
+      "per_family": 32,
+      "id_digest": "3c58e264336b82819cc87c1e41c6076c3fa754fb9a53833c2e979838757f6272"
+    },
+    "pilot": {
+      "seed": 351,
+      "prefix": "P",
+      "families": 12,
+      "per_family": 24,
+      "id_digest": "797648b8ae914047eb3e92ea0bdeda68e0b2f322c2ddbd75ddda6d390b428250"
+    },
+    "challenge": {
+      "seed": 431,
+      "prefix": "H",
+      "families": 12,
+      "per_family": 24,
+      "id_digest": "eb977a4aa302d997273790c3208ebfe55285f722b73ee32625efd17f82c8477b"
+    },
+    "test": {
+      "seed": 571,
+      "prefix": "T",
+      "families": 64,
+      "per_family": 32,
+      "id_digest": "8d588db9ab3a851c271406161138cd22989e43cc488a4d7fbd747c249c015037"
+    }
+  },
+  "sha256": {
+    "docs/PROTOCOL.md": "410182bd7df6db63a0563d50c17b68b2b2374a41bfef57b9be41a286ee5df045",
+    "requirements.txt": "ca2e33b01af5c5fcf391587a131f54342701cf89bd00d40856b927dacbccbc4a",
+    "lock.py": "fe9dba17773293a6cf57df0e9f5b96e9eacf0610598e8d1459d902d192187ed4",
+    "artifacts/model.json": "3ad75f63ee99d5ec6b18addd304e1099bc801bea163d30caa20fca2b4ac18edd",
+    "data/pilot.csv.gz": "6210a5288c0af0f8e85ad37110c77e90e6045a3508475d31f037788d1ab057b7",
+    "quayveil/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "quayveil/analyse.py": "2b7cd82a4cff5fa0b1207ca9f3e308acd2bdd6052ba22e2f2626887a2c7cd49c",
+    "quayveil/decision.py": "3371a5f83c1c5b3f97ab2e9f4dc419129ef19725dbdad6ed3d056f27d81c01e7",
+    "quayveil/learn.py": "f9dca2900e21a05c1f4733b98abc41dd05f4c46b7aa52f4d9c7aae96aabd0215",
+    "quayveil/run.py": "71502b65bc0e8ab26d605c96aa741d11e127616defec0115384da75c4070fd36",
+    "quayveil/secure.py": "9323eb8894efe421ea388877b30521a86c945b2c8b7a3fe1c1a354e676576680",
+    "quayveil/train.py": "f8652af5289129bf589a1bcea65c5959452e050097efd0e6aaa02cffa271d071",
+    "quayveil/yard.py": "2249f7e7382c545856876e6698c3b422ecd7aea004d31aa7de83af24ea1e54fb",
+    "tests/test_core.py": "8686f09ac1496748cdd154820c027376fcbba5cfc7ae23c44ca12dadcf7e501e"
+  }
+}

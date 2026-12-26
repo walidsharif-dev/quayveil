@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the exact version of this research software and its synthetic benchmark."
+type: software
+title: "QUAYVEIL — Encrypted warnings at blind robotic crossings"
+version: "1.0.0"
+authors:
+  - family-names: Sharif
+    given-names: Walid
+    orcid: "https://orcid.org/0009-0008-0214-3095"
+keywords: [robotics, homomorphic-encryption, latency, cooperative-perception, deep-learning]
+abstract: "A paired simulation of six warning policies for a cart at an occluded crossing. Includes measured single-query encrypted scoring and simulated transport."
+date-released: 2026-12-26
+url: "https://walidsharif.com/research/quayveil/"
+license: [MIT, CC-BY-4.0]
