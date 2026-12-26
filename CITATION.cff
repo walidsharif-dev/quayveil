@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the exact version of this research software and its synthetic benchmark."
+message: "Cite the working paper for the findings. Identify the software version and commit when reproducing the benchmark."
 type: software
 title: "QUAYVEIL — Encrypted warnings at blind robotic crossings"
 version: "1.0.0"
@@ -12,3 +12,32 @@ abstract: "A paired simulation of six warning policies for a cart at an occluded
 date-released: 2026-12-26
 url: "https://walidsharif.com/research/quayveil/"
 license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/walidsharif-dev/quayveil"
+preferred-citation:
+  type: report
+  title: "How encrypted inference and communication delay affect braking decisions at blind crossings in a simulated container terminal"
+  authors:
+    - family-names: Sharif
+      given-names: Walid
+      orcid: "https://orcid.org/0009-0008-0214-3095"
+  year: 2026
+  publisher:
+    name: Zenodo
+  version: "Revision 2"
+  doi: "10.5281/zenodo.25649096"
+  url: "https://doi.org/10.5281/zenodo.25649096"
+references:
+  - type: dataset
+    title: "QUAYVEIL | Encrypted warnings at blind robot crossings"
+    authors:
+      - family-names: Sharif
+        given-names: Walid
+    year: 2026
+    url: "https://www.kaggle.com/datasets/walidsharifdev/quayveil-robot-crossings"
+  - type: software
+    title: "QUAYVEIL · The blind crossing"
+    authors:
+      - family-names: Sharif
+        given-names: Walid
+    year: 2026
+    url: "https://huggingface.co/spaces/walidsharif-dev/quayveil"

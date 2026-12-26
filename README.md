@@ -5,6 +5,8 @@ A cart approaches a junction hidden by containers. A fixed sensor observes a cro
 
 **QV1 • 1.0.0 • 26 December 2026 • synthetic research only**
 
+[Study overview](https://walidsharif.com/research/quayveil/) · [Paper and supplement on Zenodo](https://doi.org/10.5281/zenodo.25649096) · [Replay a crossing on Hugging Face](https://huggingface.co/spaces/walidsharif-dev/quayveil) · [Synthetic dataset on Kaggle](https://www.kaggle.com/datasets/walidsharifdev/quayveil-robot-crossings)
+
 In 2,048 paired encounters the local rule completed **54 more clean crossings** than the encrypted service. A clean trip clears by 6.5 seconds without hard braking or footprint contact. The comparison uses every trip including timeouts. In the matched remote comparison both methods voted the same way in all encounters, but 83 positive replies lost their chance to intervene at the encrypted service’s delivery time.
 
 | Policy | Clean / 2,048 | Rate | Contacts | Hard braking |
@@ -51,7 +53,7 @@ python explore.py
 python figures.py
 ```
 
-Use a different empty measurement directory for every fresh run. The start marker prevents accidental repeats. A new run generates new keys, loads and timings. Compare rates without requiring byte equality. The final three commands use the archived run. To recreate training, work on a disposable copy, run `python -m quayveil.train` and compare its model with the archived one. The first Kaggle notebook provides the same training path using explicit input tracks. Floating point differences can change the model digest. Preserve the original lock.
+Use a different empty measurement directory for every fresh run. The start marker prevents accidental repeats. A new run generates new keys, loads and timings. Compare rates without requiring byte equality. The final three commands use the archived run. To recreate training, work on a disposable copy, run `python -m quayveil.train` and compare its model with the archived one. The [Kaggle dataset](https://www.kaggle.com/datasets/walidsharifdev/quayveil-robot-crossings) supplies the sensor tracks and labels for the training and evaluation splits. Floating point differences can change the model digest. Preserve the original lock.
 
 ## Inspect a disagreement
 
@@ -85,4 +87,8 @@ MIT covers the original QV1 code and notebook source. CC BY 4.0 covers the origi
 
 Walid Sharif proposed combining robotics and deep learning with encrypted computation. He directed the project and was its sole human contributor. He developed the six interpretations with AI assistance. OpenAI ChatGPT and Codex developed the experimental design, wrote and ran the simulation and model-training code, analysed the results, produced the figures and interfaces, and drafted and revised the manuscript. AI also helped formulate the interpretations. A separate AI reviewer recalculated the main table from archived observations. This was an internal check. No external peer review has taken place.
 
-[How encrypted inference and communication delay affect braking decisions at blind crossings in a simulated container terminal](https://walidsharif.com/research/quayveil/) · Working paper, Revision 2 · Walid Sharif, [ORCID 0009-0008-0214-3095](https://orcid.org/0009-0008-0214-3095).
+## Citation
+
+Walid Sharif (2026). [How encrypted inference and communication delay affect braking decisions at blind crossings in a simulated container terminal](https://doi.org/10.5281/zenodo.25649096). Working paper, Revision 2. Zenodo. DOI [**10.5281/zenodo.25649096**](https://doi.org/10.5281/zenodo.25649096). [ORCID 0009-0008-0214-3095](https://orcid.org/0009-0008-0214-3095).
+
+The DOI identifies the working paper and its supplement. When reproducing the benchmark, also cite this repository, software version 1.0.0 and the specific commit used. See [CITATION.cff](CITATION.cff).
