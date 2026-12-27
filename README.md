@@ -70,7 +70,7 @@ T004-02 has a 150 ms cut-off. Its encrypted reply was positive and arrived at 17
 
 A trained causal encoder runs locally. CKKS protects 16 features for the last affine operation only. The cryptographic operations ran on one CPU host with a public-only worker. The paired conventional arm also gives that worker corresponding plaintext in this synthetic benchmark. This experiment measures utility, with no end-to-end confidentiality assurance. The 50 Mbit/s link, propagation, queue and loss are simulated. No live network or robot was used.
 
-Read the [trust model](docs/TRUST.md), [model card](docs/MODEL-CARD.md), [data dictionary](docs/DATA-DICTIONARY.md), [environment](docs/ENVIRONMENT.md) and [rights inventory](docs/RIGHTS.md). No field or safety validation was performed. This package is independent of the author's other research software. AI assistance was used for development, experiments, writing and internal checking. External peer review has not taken place.
+Read the [trust model](docs/TRUST.md), [model card](docs/MODEL-CARD.md), [data dictionary](docs/DATA-DICTIONARY.md), [environment](docs/ENVIRONMENT.md) and [rights inventory](docs/RIGHTS.md). No field or safety validation was performed. This package is independent of the author's other research software. External peer review has not taken place.
 
 ## Contents
 
@@ -86,6 +86,8 @@ Report a discrepancy with the version, scenario ID, environment and minimal repr
 MIT covers the original QV1 code and notebook source. CC BY 4.0 covers the original paper, figures, synthetic data, results tables and the QV1 model, including scaling and calibration. Third-party components retain their own terms.
 
 Walid Sharif proposed combining robotics and deep learning with encrypted computation. He directed the project and was its sole human contributor. He developed the six interpretations with AI assistance. OpenAI ChatGPT and Codex developed the experimental design, wrote and ran the simulation and model-training code, analysed the results, produced the figures and interfaces, and drafted and revised the manuscript. AI also helped formulate the interpretations. A separate AI reviewer recalculated the main table from archived observations. This was an internal check. No external peer review has taken place.
+
+[Editorial Policy](https://walidsharif.com/editorial-policy/)
 
 ## Citation
 
